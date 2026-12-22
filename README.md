@@ -18,5 +18,5 @@ python -m unittest test_booking_validator.py -v
 ## Author
 
 **Mohamad Yamen Abdullah** — AI Solutions Engineer (`n8n`, `PostgreSQL`, `Ollama`, `Python`) · Stuttgart, Germany  
-- Portfolio: https://lab-ultron.netlify.app/
+- Portfolio: https://lab-kortex.netlify.app/
 - LinkedIn: https://www.linkedin.com/in/mohamad-yamen-abdullah-393909370/
