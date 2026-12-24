@@ -2,7 +2,7 @@
 
 > **Portfolio / learning project.** Built and tested on my own machine. It is not used in production and has not been reviewed by a security or legal expert.
 
-A blueprint for **rental and hospitality booking automation**. The database itself refuses overlapping bookings, so two requests at the same time cannot book the same room.
+A small demo backend for **rental and hospitality bookings**, built to learn how to stop double bookings. The database itself refuses overlapping bookings, so two requests at the same time cannot book the same room.
 
 ## Architecture
 
